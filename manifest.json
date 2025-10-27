@@ -1,0 +1,22 @@
+{
+  "name": "ARIVELLE",
+  "short_name": "ARIVELLE",
+  "description": "Luxury bags and shoes for modern women.",
+  "start_url": "index.html",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#F7E7CE",
+  "theme_color": "#B79647",
+  "icons": [
+    {
+      "src": "images/arivelle_app_icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "images/arivelle_app_icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
