@@ -144,6 +144,18 @@ nav button:hover {
   font-weight: 600;
   color: #800020;
 }
+
+.product-card button {
+  padding: 8px;
+  border: none;
+  border-radius: 5px;
+  background-color: #b79647;
+  color: #fffff0;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
 /* --- Newsletter --- */
 .newsletter {
   background-color: #800020; /* Burgundy */
@@ -188,6 +200,59 @@ footer a {
 }
 footer a:hover {
   color: #800020;
+}
+
+.about-section,
+.contact-section {
+  padding: 50px 40px;
+  max-width: 60%;
+  font-size: larger;
+  line-height: 2em;
+  margin: auto;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.contact-info {
+  margin: 50px 20px;
+}
+
+.about-section h2,
+.contact-section h2 {
+  color: #b79647;
+}
+
+.value-list {
+  padding-left: 20px;
+  list-style: disc;
+}
+
+.contact-section form {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 14px;
+  background: #f8f8f8;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.contact-section form button {
+  background: #b79647;
+  color: #fff;
+  padding: 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  border: none;
+}
+
+form button:hover {
+  background: #800020;
 }
 
 /* --- Responsive --- */
